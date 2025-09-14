@@ -1,6 +1,6 @@
 # 📊 Business Insights 360 – Power BI Project  
 
-🔗 **Live Dashboard:** https://app.powerbi.com/view?r=eyJrIjoiNTViODNkMzAtNjkxNy00ZjZlLTk5ZDQtNzM1MmNhODk0MTQwIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9  
+🔗 **Live Dashboard:** [Click here](https://app.powerbi.com/view?r=eyJrIjoiNTViODNkMzAtNjkxNy00ZjZlLTk5ZDQtNzM1MmNhODk0MTQwIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9) 
 
 ---
 
